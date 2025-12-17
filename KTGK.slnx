@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="KTGK.BUS/KTGK.BUS.csproj" Id="c3bcaba7-254d-47cc-99b7-5e4dfd05ebe4" />
+  <Project Path="KTGK.DAL/KTGK.DAL.csproj" Id="823def40-36d7-45b2-9736-db9025656990" />
+  <Project Path="KTGK.GUI/KTGK.GUI.csproj" Id="17cec85e-3d0c-4764-93e8-2d10684812e4" />
+</Solution>
